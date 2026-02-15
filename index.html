@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:;">
+    <title>Umut Aydemir — iOS Developer</title>
+    <meta name="description"
+        content="Portfolio of Umut Aydemir — an iOS developer specializing in native Swift apps with a focus on beautiful UI/UX and clean architecture.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== PAGE LOAD TRANSITION ===== -->
+    <div class="page-loader" id="pageLoader">
+        <div class="page-loader__bar"></div>
+        <div class="page-loader__bar"></div>
+        <div class="page-loader__bar"></div>
+        <div class="page-loader__bar"></div>
+        <div class="page-loader__bar"></div>
+    </div>
+
+    <!-- ===== CUSTOM CURSOR ===== -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <!-- ===== SCROLL PROGRESS BAR ===== -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ===== NOISE TEXTURE OVERLAY ===== -->
+    <div class="noise-overlay"></div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="navbar__logo" id="navbarLogo">Umut Aydemir</a>
+            <div class="navbar__links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="navbar__menu-btn" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-overlay"></div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <div class="hero__orb hero__orb--1"></div>
+            <div class="hero__orb hero__orb--2"></div>
+            <div class="hero__orb hero__orb--3"></div>
+            <div class="hero__grid"></div>
+            <div class="hero__spotlight" id="heroSpotlight"></div>
+            <div class="hero__particles" id="heroParticles"></div>
+        </div>
+        <div class="hero__content">
+            <div class="hero__badge magnetic">
+                <span class="dot"></span>
+                Available for freelance work
+            </div>
+            <h1 class="hero__title" id="heroTitle">
+                Hi, I'm <span class="gradient-text" id="heroNameTarget">Umut Aydemir</span>
+            </h1>
+            <p class="hero__subtitle">
+                <span class="hero__typing-text"></span><span class="hero__typing-cursor"></span>
+            </p>
+            <div class="hero__cta-group">
+                <a href="#projects" class="btn btn--primary magnetic">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <path d="M3 9h18" />
+                        <path d="M9 21V9" />
+                    </svg>
+                    View Projects
+                </a>
+                <a href="#contact" class="btn btn--secondary magnetic">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+        <div class="hero__scroll-indicator">
+            <span>Scroll</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__label">About Me</span>
+                <h2 class="section__title">Passionate About iOS</h2>
+                <p class="section__description">I design and build native iOS applications that combine stunning visual
+                    design with robust Swift architecture.</p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Bio Card -->
+                <div class="bento-card bento-card--bio glass-card reveal-left">
+                    <h3 class="bento-card__title">
+                        <span class="bento-card__icon">👋</span> Who I Am
+                    </h3>
+                    <p>I’m an <span class="text-highlight">iOS Developer</span> passionate about building <span
+                            class="text-highlight">native Apple applications</span> using <span
+                            class="text-highlight">Swift</span>. I specialize in creating <span
+                            class="text-highlight">intuitive, performant user experiences</span> with clean,
+                        maintainable code — from <span class="text-highlight">SwiftUI</span> to <span
+                            class="text-highlight">UIKit</span> and everything in between.</p>
+                    <p>My journey started with a curiosity for how apps could improve daily life. Since then, I’ve
+                        developed applications within the <span class="text-highlight">EdTech</span> and <span
+                            class="text-highlight">Gamification</span> spaces — each one crafted with attention to every
+                        pixel and every line of Swift code.</p>
+                    <p>When I’m not coding, you’ll find me exploring <span class="text-highlight">Apple’s latest
+                            frameworks</span>, conducting research on <span class="text-highlight">AI-supported
+                            Cybersecurity</span> for my Master's degree, or experimenting with new <span
+                            class="text-highlight">iOS design patterns</span>.</p>
+                </div>
+
+                <!-- Decorative Code Window -->
+                <div class="bento-card bento-card--code glass-card reveal-right">
+                    <div class="code-window">
+                        <div class="code-window__header">
+                            <div class="code-window__dots">
+                                <span class="code-dot code-dot--red"></span>
+                                <span class="code-dot code-dot--yellow"></span>
+                                <span class="code-dot code-dot--green"></span>
+                            </div>
+                            <span class="code-window__filename">ContentView.swift</span>
+                        </div>
+                        <pre class="code-window__body"><code><span class="code-kw">struct</span> <span class="code-type">ContentView</span>: <span class="code-type">View</span> {
+  <span class="code-kw">@State private var</span> isActive = <span class="code-kw">true</span>
+
+  <span class="code-kw">var</span> body: <span class="code-kw">some</span> <span class="code-type">View</span> {
+    <span class="code-type">NavigationStack</span> {
+      <span class="code-type">List</span>(projects) { item <span class="code-kw">in</span>
+        <span class="code-type">ProjectCard</span>(data: item)
+          .<span class="code-fn">shadow</span>(radius: <span class="code-num">8</span>)
+          .<span class="code-fn">transition</span>(.<span class="code-fn">slide</span>)
+      }
+      .<span class="code-fn">navigationTitle</span>(<span class="code-str">"Portfolio"</span>)
+      .<span class="code-fn">refreshable</span> { <span class="code-kw">await</span> <span class="code-fn">reload</span>() }
+    }
+  }
+}</code></pre>
+                    </div>
+                </div>
+
+                <!-- Constellation Tech Stack — Full Width -->
+                <div class="bento-card bento-card--skills glass-card reveal">
+                    <div class="constellation" id="constellation">
+                        <!-- Deep-space starfield -->
+                        <div class="constellation__stars"></div>
+                        <div class="constellation__stars constellation__stars--layer2"></div>
+
+                        <!-- Nebula background glow (multi-layer) -->
+                        <div class="constellation__nebula"></div>
+                        <div class="constellation__nebula constellation__nebula--accent"></div>
+
+                        <!-- SVG Layer -->
+                        <svg class="constellation__svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet">
+                            <defs>
+                                <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#88c0d0" stop-opacity="0.2" />
+                                    <stop offset="60%" stop-color="#88c0d0" stop-opacity="0.04" />
+                                    <stop offset="100%" stop-color="#88c0d0" stop-opacity="0" />
+                                </radialGradient>
+                                <!-- Signal pulse gradient -->
+                                <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#88c0d0" stop-opacity="0" />
+                                    <stop offset="50%" stop-color="#a0d8e8" stop-opacity="0.9" />
+                                    <stop offset="100%" stop-color="#88c0d0" stop-opacity="0" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Center glow -->
+                            <circle cx="50" cy="50" r="12" fill="url(#orbGlow)" />
+                            <!-- Orbit rings -->
+                            <circle class="orbit-ring" cx="50" cy="50" r="16" />
+                            <circle class="orbit-ring orbit-ring--mid" cx="50" cy="50" r="29" />
+                            <circle class="orbit-ring orbit-ring--outer" cx="50" cy="50" r="43" />
+                            <!-- Signal pulse lines (animated dots traveling outward) -->
+                            <line class="c-signal" x1="50" y1="50" x2="58" y2="36" style="--sig-delay:0s" />
+                            <line class="c-signal" x1="50" y1="50" x2="64" y2="58" style="--sig-delay:1.2s" />
+                            <line class="c-signal" x1="50" y1="50" x2="41" y2="63" style="--sig-delay:2.4s" />
+                            <line class="c-signal" x1="50" y1="50" x2="36" y2="42" style="--sig-delay:3.6s" />
+                            <!-- Constellation lines: Center → Ring 1 -->
+                            <line class="c-line c-line--p" x1="50" y1="50" x2="58" y2="36" />
+                            <line class="c-line c-line--p" x1="50" y1="50" x2="64" y2="58" />
+                            <line class="c-line c-line--p" x1="50" y1="50" x2="41" y2="63" />
+                            <line class="c-line c-line--p" x1="50" y1="50" x2="36" y2="42" />
+                            <!-- Ring 1 → Ring 2 -->
+                            <line class="c-line c-line--s" x1="58" y1="36" x2="55" y2="22" />
+                            <line class="c-line c-line--s" x1="58" y1="36" x2="78" y2="43" />
+                            <line class="c-line c-line--s" x1="64" y1="58" x2="78" y2="43" />
+                            <line class="c-line c-line--s" x1="64" y1="58" x2="67" y2="74" />
+                            <line class="c-line c-line--s" x1="41" y1="63" x2="32" y2="73" />
+                            <line class="c-line c-line--s" x1="36" y1="42" x2="23" y2="38" />
+                            <line class="c-line c-line--s" x1="36" y1="42" x2="32" y2="73" />
+                            <!-- Ring 2 → Ring 3 -->
+                            <line class="c-line c-line--t" x1="55" y1="22" x2="69" y2="10" />
+                            <line class="c-line c-line--t" x1="55" y1="22" x2="31" y2="11" />
+                            <line class="c-line c-line--t" x1="78" y1="43" x2="92" y2="41" />
+                            <line class="c-line c-line--t" x1="67" y1="74" x2="82" y2="80" />
+                            <line class="c-line c-line--t" x1="32" y1="73" x2="16" y2="77" />
+                            <line class="c-line c-line--t" x1="32" y1="73" x2="48" y2="93" />
+                            <line class="c-line c-line--t" x1="23" y1="38" x2="8" y2="38" />
+                        </svg>
+
+                        <!-- Orbiting particles -->
+                        <div class="orbit-track" style="--r:16%;--dur:22s">
+                            <div class="orbit-particle"></div>
+                        </div>
+                        <div class="orbit-track orbit-track--reverse" style="--r:29%;--dur:34s">
+                            <div class="orbit-particle orbit-particle--dim"></div>
+                        </div>
+                        <div class="orbit-track" style="--r:43%;--dur:50s">
+                            <div class="orbit-particle orbit-particle--dim"></div>
+                        </div>
+
+                        <!-- Center Orb -->
+                        <div class="constellation__center">
+                            <div class="constellation__orb">
+                                <div class="constellation__orb-ring"></div>
+                            </div>
+                            <span class="constellation__center-label">iOS</span>
+                        </div>
+
+                        <!-- Ring 1: Core (organic angles ~35°, 120°, 215°, 300°) -->
+                        <div class="c-node c-node--r1" style="left:58%;top:36%">
+                            <span class="c-node__dot"></span><span class="c-node__label">Swift</span>
+                        </div>
+                        <div class="c-node c-node--r1" style="left:64%;top:58%">
+                            <span class="c-node__dot"></span><span class="c-node__label">SwiftUI</span>
+                        </div>
+                        <div class="c-node c-node--r1" style="left:41%;top:63%">
+                            <span class="c-node__dot"></span><span class="c-node__label">UIKit</span>
+                        </div>
+                        <div class="c-node c-node--r1" style="left:36%;top:42%">
+                            <span class="c-node__dot"></span><span class="c-node__label">Combine</span>
+                        </div>
+
+                        <!-- Ring 2: Frameworks (organic angles) -->
+                        <div class="c-node c-node--r2" style="left:55%;top:22%">
+                            <span class="c-node__dot"></span><span class="c-node__label">Core Data</span>
+                        </div>
+                        <div class="c-node c-node--r2" style="left:78%;top:43%">
+                            <span class="c-node__dot"></span><span class="c-node__label">Core ML</span>
+                        </div>
+                        <div class="c-node c-node--r2" style="left:67%;top:74%">
+                            <span class="c-node__dot"></span><span class="c-node__label">CloudKit</span>
+                        </div>
+                        <div class="c-node c-node--r2" style="left:32%;top:73%">
+                            <span class="c-node__dot"></span><span class="c-node__label">Firebase</span>
+                        </div>
+                        <div class="c-node c-node--r2" style="left:23%;top:38%">
+                            <span class="c-node__dot"></span><span class="c-node__label">XCTest</span>
+                        </div>
+
+                        <!-- Ring 3: Tools & Patterns (organic angles) -->
+                        <div class="c-node c-node--r3" style="left:69%;top:10%">
+                            <span class="c-node__dot"></span><span class="c-node__label">SPM</span>
+                        </div>
+                        <div class="c-node c-node--r3" style="left:92%;top:41%">
+                            <span class="c-node__dot"></span><span class="c-node__label">CI/CD</span>
+                        </div>
+                        <div class="c-node c-node--r3" style="left:82%;top:80%">
+                            <span class="c-node__dot"></span><span class="c-node__label">Figma</span>
+                        </div>
+                        <div class="c-node c-node--r3" style="left:48%;top:93%">
+                            <span class="c-node__dot"></span><span class="c-node__label">REST APIs</span>
+                        </div>
+                        <div class="c-node c-node--r3" style="left:16%;top:77%">
+                            <span class="c-node__dot"></span><span class="c-node__label">Security</span>
+                        </div>
+                        <div class="c-node c-node--r3" style="left:8%;top:38%">
+                            <span class="c-node__dot"></span><span class="c-node__label">A11y</span>
+                        </div>
+                        <div class="c-node c-node--r3" style="left:31%;top:11%">
+                            <span class="c-node__dot"></span><span class="c-node__label">MVVM</span>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Fallback -->
+                    <div class="skill-cloud--mobile">
+                        <span class="skill-chip">Swift</span>
+                        <span class="skill-chip">SwiftUI</span>
+                        <span class="skill-chip">UIKit</span>
+                        <span class="skill-chip">Combine</span>
+                        <span class="skill-chip">Core Data</span>
+                        <span class="skill-chip">Core ML</span>
+                        <span class="skill-chip">CloudKit</span>
+                        <span class="skill-chip">Firebase</span>
+                        <span class="skill-chip">XCTest</span>
+                        <span class="skill-chip">SPM</span>
+                        <span class="skill-chip">CI/CD</span>
+                        <span class="skill-chip">Figma</span>
+                        <span class="skill-chip">REST APIs</span>
+                        <span class="skill-chip">Security</span>
+                        <span class="skill-chip">A11y</span>
+                        <span class="skill-chip">MVVM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TECH STACK MARQUEE ===== -->
+    <section class="marquee-section">
+        <div class="marquee">
+            <div class="marquee__track">
+                <span class="marquee__item">Swift</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">SwiftUI</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">UIKit</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">Combine</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">Core Data</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">Core ML</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">CloudKit</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">HealthKit</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">ARKit</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">XCTest</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">SPM</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">MVVM</span>
+                <span class="marquee__sep">✦</span>
+                <!-- Duplicate for seamless loop -->
+                <span class="marquee__item">Swift</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">SwiftUI</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">UIKit</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">Combine</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">Core Data</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">Core ML</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">CloudKit</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">HealthKit</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">ARKit</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">XCTest</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">SPM</span>
+                <span class="marquee__sep">✦</span>
+                <span class="marquee__item">MVVM</span>
+                <span class="marquee__sep">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__label">Projects</span>
+                <h2 class="section__title">Featured Work</h2>
+                <p class="section__description">A selection of apps I've designed and developed — each solving a real
+                    problem with a delightful experience.</p>
+            </div>
+
+            <!-- Project 1: CineScroll -->
+            <div class="project-card reveal-scale" id="project-cinescroll">
+                <div class="project-card__info">
+                    <div class="project-card__icon">🎬</div>
+                    <h3 class="project-card__name">CineScroll</h3>
+                    <div class="project-card__rating">
+                        <div class="stars" data-rating="4.9">
+                            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span
+                                class="star">★</span><span class="star">★</span>
+                        </div>
+                        <span class="rating-text">4.9 (Coming Soon)</span>
+                    </div>
+                    <p class="project-card__description">A next-generation movie discovery platform designed to end
+                        indecision. Built with a custom <strong>Node.js</strong> backend on <strong>Vercel</strong> to
+                        handle freemium logic and eliminate cold starts. Features a native-feel YouTube video player
+                        with auto-scroll, legal compliance, and <strong>AI-powered chat</strong> for personalized
+                        recommendations. A seamless blend of <strong>SwiftUI</strong> frontend and robust backend
+                        engineering.</p>
+                    <div class="project-card__tags">
+                        <span class="project-tag">SwiftUI</span>
+                        <span class="project-tag">Node.js</span>
+                        <span class="project-tag">Vercel</span>
+                        <span class="project-tag">MongoDB</span>
+                        <span class="project-tag">AI Integration</span>
+                    </div>
+                    <div class="project-card__links">
+                        <a href="#" class="project-link project-link--primary magnetic" rel="noopener noreferrer">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                            </svg>
+                            App Store
+                        </a>
+                        <a href="#" class="project-link project-link--secondary magnetic" rel="noopener noreferrer">
+                            Learn More →
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card__mockup">
+                    <div class="phone-mockup">
+                        <div class="phone-mockup__notch"></div>
+                        <div class="phone-mockup__screen">
+                            <img src="assets/cinescroll.png" alt="CineScroll App Interface"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: ThinkLike -->
+            <div class="project-card reveal-scale" id="project-thinklike">
+                <div class="project-card__info">
+                    <div class="project-card__icon">🧠</div>
+                    <h3 class="project-card__name">ThinkLike</h3>
+                    <div class="project-card__rating">
+                        <div class="stars" data-rating="4.8">
+                            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span
+                                class="star">★</span><span class="star half">★</span>
+                        </div>
+                        <span class="rating-text">4.8 (Coming Soon)</span>
+                    </div>
+                    <p class="project-card__description">An immersive AI chat experience that lets you converse with
+                        history's greatest minds. Engage in deep, persona-driven dialogues with figures like Einstein
+                        and Socrates, powered by <strong>advanced LLMs</strong>. Built with a scalable
+                        <strong>SwiftUI</strong> architecture, real-time responses, and a seamless freemium model
+                        integrated via <strong>RevenueCat</strong>.
+                    </p>
+                    <div class="project-card__tags">
+                        <span class="project-tag">SwiftUI</span>
+                        <span class="project-tag">OpenAI API</span>
+                        <span class="project-tag">RevenueCat</span>
+                        <span class="project-tag">Firebase</span>
+                    </div>
+                    <div class="project-card__links">
+                        <a href="#" class="project-link project-link--primary magnetic" rel="noopener noreferrer">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                            </svg>
+                            App Store
+                        </a>
+                        <a href="#" class="project-link project-link--secondary magnetic" rel="noopener noreferrer">
+                            Learn More →
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card__mockup">
+                    <div class="phone-mockup">
+                        <div class="phone-mockup__notch"></div>
+                        <div class="phone-mockup__screen">
+                            <img src="assets/thinklike.png" alt="ThinkLike App Interface"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Mars Odyssey -->
+            <div class="project-card reveal-scale" id="project-cardgame">
+                <div class="project-card__info">
+                    <div class="project-card__icon">🚀</div>
+                    <h3 class="project-card__name">Mars Odyssey</h3>
+                    <div class="project-card__rating">
+                        <div class="stars" data-rating="4.9">
+                            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span
+                                class="star">★</span><span class="star">★</span>
+                        </div>
+                        <span class="rating-text">4.9 (Coming Soon)</span>
+                    </div>
+                    <p class="project-card__description">A gripping survival card game set on the Red Planet. Manage
+                        resources, make critical choices with a swipe, and uncover branching narratives in your capsule.
+                        Built with a custom <strong>SpriteKit</strong> engine, featuring a <strong>data-driven</strong>
+                        card system and immersive <strong>dynamic UI</strong> effects.</p>
+                    <div class="project-card__tags">
+                        <span class="project-tag">SpriteKit</span>
+                        <span class="project-tag">Swift</span>
+                        <span class="project-tag">GamePlayKit</span>
+                        <span class="project-tag">JSON Data</span>
+                    </div>
+                    <div class="project-card__links">
+                        <a href="#" class="project-link project-link--primary magnetic" rel="noopener noreferrer">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                            </svg>
+                            App Store
+                        </a>
+                        <a href="#" class="project-link project-link--secondary magnetic" rel="noopener noreferrer">
+                            Learn More →
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card__mockup">
+                    <div class="phone-mockup">
+                        <div class="phone-mockup__notch"></div>
+                        <div class="phone-mockup__screen">
+                            <img src="assets/cardgame.png" alt="Mars Odyssey Game Interface"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Code Quest -->
+            <div class="project-card reveal-scale" id="project-codinggame">
+                <div class="project-card__mockup">
+                    <div class="phone-mockup">
+                        <div class="phone-mockup__screen">
+                            <img src="assets/codinggame.png" alt="Code Quest Game Interface">
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card__info">
+                    <span
+                        style="display: inline-block; padding: 6px 18px; background: rgba(136,192,208,0.1); border: 1px solid rgba(136,192,208,0.25); border-radius: 100px; font-size: 0.75rem; font-weight: 600; color: var(--accent-2); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px;">🎓
+                        Bachelor's Thesis</span>
+                    <h3 class="project-card__name">Code Quest</h3>
+                    <p class="project-card__description">A gamified adventure that teaches programming concepts
+                        through time travel. Journey to <strong>Ancient Rome</strong> and <strong>China</strong>,
+                        solving logic puzzles with <strong>loops</strong> and algorithms. Built entirely with
+                        <strong>SpriteKit</strong> and <strong>Swift</strong>, featuring a custom dialogue system,
+                        drag-and-drop code blocks, and interactive mini-games.
+                    </p>
+                    <div class="project-card__tags">
+                        <span class="project-tag">SpriteKit</span>
+                        <span class="project-tag">Swift</span>
+                        <span class="project-tag">Education</span>
+                        <span class="project-tag">Gamification</span>
+                    </div>
+                    <div class="project-card__links">
+                        <a href="#" class="project-link project-link--primary magnetic" rel="noopener noreferrer">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                            </svg>
+                            App Store
+                        </a>
+                        <a href="#" class="project-link project-link--secondary magnetic" rel="noopener noreferrer">
+                            Learn More →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__label">Contact</span>
+                <h2 class="section__title">Let's Work Together</h2>
+                <p class="section__description">Have a project in mind or just want to say hello? I'd love to hear from
+                    you.</p>
+            </div>
+
+            <div class="contact__content reveal">
+                <div class="contact__links stagger-children">
+                    <a href="https://github.com/UmutAydemir1" class="contact-link magnetic" target="_blank"
+                        rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/umut-aydemir11/" class="contact-link magnetic" target="_blank"
+                        rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                        LinkedIn
+                    </a>
+                    <a href="https://twitter.com" class="contact-link magnetic" target="_blank"
+                        rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                        X (Twitter)
+                    </a>
+                    <a href="mailto:umutaydemir883@gmail.com" class="contact-link magnetic">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        Email
+                    </a>
+                </div>
+
+                <div class="contact__email reveal">
+                    <a href="mailto:umutaydemir883@gmail.com">umutaydemir883@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">&copy; 2026 Umut Aydemir. All rights reserved.</p>
+            <div class="footer__links">
+                <a href="#hero">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Flying name clone (animates between navbar ↔ hero) -->
+    <span class="flying-name" id="flyingName">Umut Aydemir</span>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
